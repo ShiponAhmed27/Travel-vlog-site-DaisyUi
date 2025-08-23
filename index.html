@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipon The Traveller</title> 
+           <!-- Google Poppins font CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <!-- Daisy Ui CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        .font-poppins {
+            font-family: "Poppins", sans-serif;
+        }
+    </style>
+</head>
+<body class="font-poppins bg-gray-100">
+    
+    <!-- Header Section -->
+    <header class="md:container mx-auto mt-5">
+        <div class="navbar bg-base-100 shadow-sm">
+        <div class="navbar-start">
+            <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+            </div>
+            <ul
+                tabindex="0"
+                class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                <div class="join-item">
+                    <div>
+                        <div>
+                        <input class="input join-item" placeholder="Search place" />
+                        </div>
+                    </div>
+                    <select class="select join-item">
+                        <option disabled selected>Filter</option>
+                        <option>Tample</option>
+                        <option>Waterfall</option>
+                        <option>Sea-Beach</option>
+                    </select>
+                    <div class="indicator">
+                        <button class="btn join-item">Search</button>
+                    </div>
+                </div>
+            </ul>
+            </div>
+            <a class="btn font-bold btn-ghost text-blue-800 text-2xl">ShiponTheTraveller</a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1">
+            <div class="join">
+                    <div>
+                        <div>
+                        <input class="input join-item" placeholder="Search place" />
+                        </div>
+                    </div>
+                    <select class="select join-item">
+                        <option disabled selected>Filter</option>
+                        <option>Mountain</option>
+                        <option>Waterfall</option>
+                        <option>Historical Place</option>
+                    </select>
+                    <div class="indicator">
+                        <button class="btn join-item">Search</button>
+                    </div>
+                </div>
+            </ul>
+        </div>
+
+        <div class="navbar-end">
+            <a class="btn btn-neutral bg-black-100 font-bold text-2xl" onclick="document.location='https://www.youtube.com/@ShiponTheTraveller'"> YouTube</a>
+        </div>
+        </div>
+    </header>
+    <!-- Main Section -->
+    <main class="md:container mx-auto mt-5">
+          <!-- Cinematic video section -->
+         <section class="">
+          <div class="item-center my-10">
+            <h1 class="text-3xl font-bold text-center">Explore Motherland</h1> 
+          </div>
+            <div class="place-items-center">
+                <iframe class="aspect-retro w-[620px] h-[350px] rounded-box" src="travel.mp4"></iframe>
+            </div>
+         </section>
+
+         <!-- Roadmap Section -->
+          <section>
+          <div class="item-center my-10">
+            <h1 class="text-3xl font-bold text-center">Tour Roadmap</h1> 
+          </div>
+          <div class="">
+            <ul class="timeline place-content-center">
+            <li>
+                <div class="timeline-start timeline-box">Planning the Trip</div>
+                <div class="timeline-middle">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                    class="text-primary h-5 w-5"
+                >
+                    <path
+                    fill-rule="evenodd"
+                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
+                    clip-rule="evenodd"
+                    />
+                </svg>
+                </div>
+                <hr class="bg-primary" />
+            </li>
+            <li>
+                <hr class="bg-primary" />
+                <div class="timeline-middle">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                    class="h-5 w-5"
+                >
+                    <path
+                    fill-rule="evenodd"
+                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
+                    clip-rule="evenodd"
+                    />
+                </svg>
+                </div>
+                <div class="timeline-end timeline-box">Itinerary</div>
+                <hr class="bg-primary" />
+            </li>
+            <li>
+                <hr class="bg-primary" />
+                <div class="timeline-start timeline-box">Budget Planning</div>
+                <div class="timeline-middle">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                    class="h-5 w-5"
+                >
+                    <path
+                    fill-rule="evenodd"
+                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
+                    clip-rule="evenodd"
+                    />
+                </svg>
+                </div>
+                <hr />
+            </li>
+            <li>
+                <hr />
+                <div class="timeline-middle">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                    class="h-5 w-5"
+                >
+                    <path
+                    fill-rule="evenodd"
+                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
+                    clip-rule="evenodd"
+                    />
+                </svg>
+                </div>
+                <div class="timeline-end timeline-box">Hotel Booking</div>
+                <hr />
+            </li>
+            <li>
+                <hr />
+                <div class="timeline-start timeline-box">Destination</div>
+                <div class="timeline-middle">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                    class="h-5 w-5"
+                >
+                    <path
+                    fill-rule="evenodd"
+                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
+                    clip-rule="evenodd"
+                    />
+                </svg>
+                </div>
+            </li>
+            </ul>
+          </div>
+          </section>
+        
+         <!-- Popular place section -->
+
+        <section class="my-24">
+        <div class="item-center">
+            <h1 class="text-3xl font-bold text-center">Top Places!</h1> 
+         </div>
+        <div class="place-content-center mt-5 mb-5 gap-3 grid grid-cols-2 lg:grid-cols-5 md:grid-cols-2">
+            <!-- 1st place -->
+        <div class="card w-60 h-60 shadow-sm">
+            <figure>
+                <img
+                src="Photo/Coxsbazar.jpg.png"/>
+            </figure>
+            <div class="card-body">
+                <h2 class="font-bold text-1xl">
+                Cox's Bazar
+                <div class="badge badge-secondary">Top-1</div>
+                </h2>
+                <div class="card-actions justify-end">
+                <div class="badge badge-outline" onclick="document.location='https://youtu.be/szFbYaK52h4?si=JnlifEJt7Uj9BnWY'">view more</div>
+                </div>
+            </div>
+            </div>
+            <!-- 2nd Place -->
+            <div class="card w-60 h-60 shadow-sm">
+            <figure>
+                <img
+                src="Photo/Tanguar haor.jpg.jpeg"/>
+            </figure>
+            <div class="card-body">
+                <h2 class="font-bold text-1xl">
+                Tanguar Haor
+                <div class="badge badge-secondary">Top-2</div>
+                </h2>
+                <div class="card-actions justify-end">
+                <div class="badge badge-outline" onclick="document.location='https://youtu.be/Yl4TOfJhCmQ?si=J4j3Ny2nCClULtcU'">view more</div>
+                </div>
+            </div>
+            </div>
+            <!-- 3rd place -->
+             <div class="card w-60 h-60 shadow-sm">
+            <figure>
+                <img
+                src="Photo/Sajek velly.jpg.webp"/>
+            </figure>
+            <div class="card-body">
+                <h2 class="font-bold text-1xl">
+                Sajek Velly
+                <div class="badge badge-secondary">Top-3</div>
+                </h2>
+                <div class="card-actions justify-end">
+                <div class="badge badge-outline" onclick="document.location='https://youtu.be/ZEHc-ofqQCY?si=axJ4nYEUlu20AOiN'">view more</div>
+                </div>
+            </div>
+            </div>
+             <!-- 4th place -->
+             <div class="card w-60 h-60 shadow-sm">
+            <figure>
+                <img
+                src="Photo/Saintmartin.jpg.webp"/>
+            </figure>
+            <div class="card-body">
+                <h2 class="font-bold text-1xl">
+                SaintMartin
+                <div class="badge badge-secondary">Top-4</div>
+                </h2>
+                <div class="card-actions justify-end">
+                <div class="badge badge-outline" onclick="document.location='https://youtu.be/U7JzEl2AGb0?si=nGDBSX7QC0TWVzwQ'">view more</div>
+                </div>
+            </div>
+            </div>
+            <!-- 5th place -->
+             <div class="card w-60 h-60 shadow-sm">
+            <figure>
+                <img
+                src="Photo/Jaflong.jpg.jpg"/>
+            </figure>
+            <div class="card-body">
+                <h2 class="font-bold text-1xl ">
+                Jaflong
+                <div class="badge badge-secondary">Top-5</div>
+                </h2>
+                <div class="card-actions justify-end">
+                <div class="badge badge-outline" onclick="document.location='https://youtu.be/_6lkIiavW_g?si=hRIyxIXq5tccgMlW'">view more</div>
+                </div>
+            </div>
+            </div>
+            <!-- 6th place -->
+             <div class="card w-60 h-60 shadow-sm">
+            <figure>
+                <img
+                src="Photo/Mirinja.jpg.jpg"/>
+            </figure>
+            <div class="card-body">
+                <h2 class="font-bold text-1xl">
+                Mirinja Velly
+                <div class="badge badge-secondary">Top-6</div>
+                </h2>
+                <div class="card-actions justify-end">
+                <div class="badge badge-outline" onclick="document.location='https://youtu.be/Px1T-KFjjhY?si=IDC4w2TwnQbaN1-l'">view more</div>
+                </div>
+            </div>
+            </div>
+            <!-- 7th place -->
+             <div class="card w-60 h-60 shadow-sm">
+            <figure>
+                <img
+                src="Photo/Kuakata.jpg.jpg"/>
+            </figure>
+            <div class="card-body">
+                <h2 class="font-bold text-1xl">
+                Kuakata
+                <div class="badge badge-secondary">Top-7</div>
+                </h2>
+                <div class="card-actions justify-end">
+                <div class="badge badge-outline" onclick="document.location='https://youtu.be/SV8Y3yUm-uY?si=Sx_JEc0G9i7RD_iH'">view more</div>
+                </div>
+            </div>
+            </div>
+            <!-- 8th place -->
+             <div class="card w-60 h-60 shadow-sm">
+            <figure>
+                <img
+                src="Photo/Sadapathor.jpg.jpg"/>
+            </figure>
+            <div class="card-body">
+                <h2 class="font-bold text-1xl">
+                Sadapathor
+                <div class="badge badge-secondary">Top-8</div>
+                </h2>
+                <div class="card-actions justify-end">
+                <div class="badge badge-outline" onclick="document.location='https://youtu.be/QB05MCYBkks?si=1AMS1-bZgO9eJFjX'">view more</div>
+                </div>
+            </div>
+            </div>
+            <!-- 9th place -->
+             <div class="card w-60 h-60 shadow-sm">
+            <figure>
+                <img
+                src="Photo/Darjeeling.jpg.jpg"/>
+            </figure>
+            <div class="card-body">
+                <h2 class="font-bold text-1xl">
+                Darjeeling Tila
+                <div class="badge badge-secondary">Top-9</div>
+                </h2>
+                <div class="card-actions justify-end">
+                <div class="badge badge-outline" onclick="document.location='https://youtube.com/shorts/71RiPgxYMj0?si=qrl3uy4zhc-N4aHY'">view more</div>
+                </div>
+            </div>
+            </div>
+            <!-- 10th place -->
+             <div class="card w-60 h-60 shadow-sm">
+            <figure>
+                <img
+                src="Photo/Guliakhali.jpg.jpg"/>
+            </figure>
+            <div class="card-body">
+                <h2 class="font-bold text-1xl">
+                Guliakhali
+                <div class="badge badge-secondary">Top-10</div>
+                </h2>
+                <div class="card-actions justify-end">
+                <div class="badge badge-outline" onclick="document.location='https://youtu.be/aGih3OMNv3A?si=to9KOC_GDFZA7vSV'">view more</div>
+                </div>
+            </div>
+            </div>
+
+            </div>
+        </div>
+        </section>
+
+        <!-- Best Traveller Section -->
+         <section>
+            <div class="item-center">
+                <h1 class="text-3xl font-bold text-center">Bangladeshi Famous Travel Vlogger</h1> 
+         </div>
+         <!-- Carousel -->
+       <div class="carousel w-full lg:h-[550px] carousel-rounded bg-amber-50 my-10">
+        <!-- Traveller-1 -->
+        <div id="slide1" class="carousel-item relative w-full">
+            <div class="flex flex-col lg:flex-row p-12 lg:p-24">
+                <!-- text content -->
+                 <div class="space-y-7 flex-1">
+                    <h2 class="text-3xl font-bold">
+                        Nadir On The GO
+                    </h2>
+                    <p>
+                        Nadir Nirbas is a Bangladeshi traveller known for his adventurous spirit and passion for exploring diverse cultures and landscapes. Through his journeys across Bangladesh and beyond, he shares stories, experiences, and travel tips, inspiring others to embrace adventure. Nadir’s content reflects authenticity, curiosity, and a deep love for discovery.
+                    </p>
+                    <button class="btn btn-outline btn-success text-black" onclick="document.location='https://www.youtube.com/@NadirOnTheGoBangla'">YouTube</button>
+                 </div>
+                <!-- image content -->
+                 <div class="flex-1">
+                    <img src="Photo/Nadir.jpg" class="w-[800px] rounded-box" />
+                 </div>
+            </div>
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+            <a href="#slide3" class="btn btn-circle">❮</a>
+            <a href="#slide2" class="btn btn-circle">❯</a>
+            </div>
+        </div>
+         <!-- Traveller-2 -->
+        <div id="slide2" class="carousel-item relative w-full">
+            <div class="flex flex-col lg:flex-row p-12 lg:p-24">
+                <!-- text content -->
+                 <div class="space-y-7 flex-1">
+                    <h2 class="text-3xl font-bold">
+                        Shishir Dev
+                    </h2>
+                    <p>
+                        Shishir Dev is a passionate Bangladeshi travel vlogger behind the TravelWithShishirDeb YouTube channel, where he shares his experiences exploring Bangladesh and beyond. Since 2018, he documents cultural journeys, hidden gems, and travel guides—sparking wanderlust for adventure and discovery both domestically and internationally.
+                    </p>
+                    <button class="btn btn-outline btn-success text-black" onclick="document.location='https://www.youtube.com/@shishirdeb'">YouTube</button>
+                 </div>
+                <!-- image content -->
+                 <div class="flex-1">
+                    <img src="Photo/sishirdevtr.jpg" class="w-[800px] rounded-box" />
+                 </div>
+            </div>
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+            <a href="#slide1" class="btn btn-circle">❮</a>
+            <a href="#slide3" class="btn btn-circle">❯</a>
+            </div>
+        </div>
+         <!-- Traveller-3 -->
+        <div id="slide3" class="carousel-item relative w-full">
+            <div class="flex flex-col lg:flex-row p-12 lg:p-24">
+                <!-- text content -->
+                 <div class="space-y-7 flex-1">
+                    <h2 class="text-3xl font-bold">
+                        MD Fizz
+                    </h2>
+                    <p>
+                        The Bangladeshi travel vlogger featured in a Somoy TV segment titled (“MD Fizz leaves home in anger, now a travel vlogger”).MD Fizz is a Bangladeshi travel vlogger whose transition to content creation was notable enough to be covered by Somoy TV.His videos document his travel experiences, capturing the attention of viewers interested in local journeys and storytelling through vlogs.
+                    </p>
+                    <button class="btn btn-outline btn-success text-black" onclick="document.location='https://www.youtube.com/@MdFizz'">YouTube</button>
+                 </div>
+                <!-- image content -->
+                 <div class="flex-1">
+                    <img src="Photo/fizz.jpg" class="w-[800px] rounded-box" />
+                 </div>
+            </div>
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+            <a href="#slide2" class="btn btn-circle">❮</a>
+            <a href="#slide1" class="btn btn-circle">❯</a>
+            </div>
+        </div>
+        </div>
+         </section>
+
+        <!-- Ancient Architecture Section -->
+         <section class="">
+            <div class="item-center mb-10">
+                <h1 class="text-3xl font-bold text-center">Ancient Architecture</h1> 
+            </div>
+            <div class="grid place-content-center lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1">
+                <!-- Iteam -1 -->
+                <div class="card bg-base-100 w-96 h-96 shadow-sm">
+                <div class="card-body">
+                    <h2 class="text-2xl font-bold text-center ">Lalbagh Fort</h2>
+                    <p class="text-green-800">Lalbagh Fort, located in Dhaka, Bangladesh, is a 17th-century Mughal fort started by Prince Azam. It remains incomplete and features a mosque, tomb, and audience hall.</p>
+                </div>
+                <figure>
+                    <img
+                    src="Photo/Lalbagh kella.jpg" />
+                </figure>
+                </div>
+                <!-- Iteam -2 -->
+                <div class="card bg-base-100 w-96 h-96 shadow-sm">
+                <div class="card-body">
+                    <h2 class="text-2xl font-bold text-center">Panam City</h2>
+                    <p class="text-green-800">Panam City, located in Sonargaon, Bangladesh, is a historic abandoned city featuring 19th-century colonial architecture. Once a thriving trading hub.</p>
+                </div>
+                <figure>
+                    <img
+                    src="Photo/PanamCity.jpg" />
+                </figure>
+                </div>
+                <!-- Iteam -3 -->
+                <div class="card bg-base-100 w-96 h-96 shadow-sm">
+                <div class="card-body">
+                    <h2 class="text-2xl font-bold text-center">Ahsan Manzil</h2>
+                    <p class="text-green-800">Ahsan Manzil, located in Dhaka, Bangladesh, is a historic pink palace that served as the residence of the Nawab family. It's now a museum showcasing Mughal-era heritage.</p>
+                </div>
+                <figure>
+                    <img
+                    src="Photo/Ahsan Monjil.jpg" />
+                </figure>
+                </div>
+            </div>
+         </section>
+
+         <!-- Famous Waterfall Section-->
+         <section class="my-24">
+            
+         <div class="item-center mb-10">
+                <h1 class="text-3xl font-bold text-center">Most Famous Waterfall</h1> 
+         </div>
+         
+        <div class="grid place-content-center gap-3 lg:grid-cols-4 sm:grid-cols-2">
+            <!-- waterfall - 1 -->
+        <div class="card bg-base-100 w-70 shadow-sm">
+        <figure>
+            <img
+            src="Photo/baklai watarfall.jpg"/>
+        </figure>
+        <div class="card-body">
+            <h2 class="card-title"></h2>
+            <p>Baklai Waterfall, one of Bangladesh’s tallest (approx. 390 feet), is located in Baklai Para, Thanchi, Bandarban. Reaching it requires trekking through remote hills, best visited in winter.</p>
+            <div class="card-actions justify-end">
+            <button class="btn btn-secondary" onclick="document.location='https://youtu.be/hyFCtkTJ9gI?si=9Eoa2O68XpLS8DC-'">Baklai Waterfall</button>
+            </div>
+        </div>
+        </div>
+        <!-- waterfall - 2 -->
+        <div class="card bg-base-100 w-70 shadow-sm">
+        <figure>
+            <img
+            src="Photo/khoiyachoraaa.jpg"/>
+        </figure>
+        <div class="card-body">
+            <h2 class="card-title"></h2>
+            <p>Khoiyachora Waterfall in Mirsharai, Chittagong features nine major cascading steps through dense forest. Trekking from Baratakia Bazaar requires CNG and walking. Known as the “Queen of Waterfalls.</p>
+            <div class="card-actions justify-end">
+            <button class="btn btn-secondary" onclick="document.location='https://youtu.be/AvgexZimFbE?si=0y6YnWYqPFsx__mc'">Khoiyachora Waterfall</button>
+            </div>
+        </div>
+        </div>
+        <!-- waterfall - 3 -->
+        <div class="card bg-base-100 w-70 shadow-sm">
+        <figure>
+            <img
+            src="Photo/madhob.jpg"/>
+        </figure>
+        <div class="card-body">
+            <h2 class="card-title"></h2>
+            <p>Madhabkunda Waterfall, Bangladesh’s largest plunge (approx. 162–200 ft), is in Barlekha Upazila, Moulvibazar. Set within an eco‑park, it attracts tourists year‑round for scenic beauty, cultural lore, and picnics.</p>
+            <div class="card-actions justify-end">
+            <button class="btn btn-secondary" onclick="document.location='https://youtu.be/Nn1kCt0yplQ?si=BDSUTsc2BjVmWSHN'">Modhobkunda Waterfall</button>
+            </div>
+        </div>
+        </div>
+        <!-- waterfall - 4 -->
+        <div class="card bg-base-100 w-70 shadow-sm">
+        <figure>
+            <img
+            src="Photo/hamham1.gif"/>
+        </figure>
+        <div class="card-body">
+            <h2 class="card-title"></h2>
+            <p>Hamham Waterfall, located deep in the Rajkandi Reserve Forest near Srimangal, Moulvibazar, is a hidden natural gem. Reaching it requires trekking 7–8 km through dense jungle and hilly terrain.</p>
+            <div class="card-actions justify-end">
+            <button class="btn btn-secondary" onclick="document.location='https://youtu.be/27233NysMEc?si=sm9giAoTLLUVjeyw'">Hamham Waterfall</button>
+            </div>
+        </div>
+        </div>
+         </div>
+         </section>
+
+         <!-- Tample Section -->
+        <section class="my-24">
+            <div class="item-center mb-10">
+                <h1 class="text-3xl font-bold text-center">Highest Mountain</h1> 
+            </div>
+            <div class="grid place-content-center gap-6 lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1">
+                <!-- Iteam -1 -->
+                <div class="card bg-base-100 w-96 h-96 shadow-sm">
+                <div class="card-body">
+                    <h2 class="text-2xl font-bold text-center ">Tazingdong</h2>
+                    <p class="text-green-800">Tazingdong is the highest peak in Bangladesh, located in the Bandarban district within the Chittagong Hill Tracts. Surrounded by lush forests and tribal villages.</p>
+                </div>
+                <figure>
+                    <img
+                    src="Photo/Tazingdong2.jpg"/>
+                </figure>
+                </div>
+                <!-- Iteam -2 -->
+                <div class="card bg-base-100 w-96 h-96 shadow-sm">
+                <div class="card-body">
+                    <h2 class="text-2xl font-bold text-center">NilaChal</h2>
+                    <p class="text-green-800">Nilachal is a scenic hilltop near Bandarban town, offering breathtaking views of the surrounding hills and clouds. Located about 5 kilometers away.</p>
+                </div>
+                <figure>
+                    <img
+                    src="Photo/Nilachal.jpg" />
+                </figure>
+                </div>
+                <!-- Iteam -3 -->
+                <div class="card bg-base-100 w-96 h-96 shadow-sm">
+                <div class="card-body">
+                    <h2 class="text-2xl font-bold text-center">Keokradong</h2>
+                    <p class="text-green-800">Keokradong is one of the highest peaks in Bangladesh, located in Bandarban. Standing around 986 meters high, it’s a popular trekking destination offering scenic views and a peaceful natural environment.</p>
+                </div>
+                <figure>
+                    <img
+                    src="Photo/keokradong.jpg" />
+                </figure>
+                </div>
+                <!-- Iteam -4 -->
+                <div class="card bg-base-100 w-96 h-96 shadow-sm">
+                <div class="card-body">
+                    <h2 class="text-2xl font-bold text-center ">Kala Pahar</h2>
+                    <p class="text-green-800">Kala Pahar, meaning "Black Hill," is a notable mountain on the Bangladesh-India border. Located in the Chittagong Hill Tracts, it offers scenic beauty, forest trails, and panoramic views for trekkers.</p>
+                </div>
+                <figure>
+                    <img
+                    src="Photo/kalapahar.jpg" />
+                </figure>
+                </div>
+                <!-- Iteam -5 -->
+                <div class="card bg-base-100 w-96 h-96 shadow-sm">
+                <div class="card-body">
+                    <h2 class="text-2xl font-bold text-center">Dim Pahar</h2>
+                    <p class="text-green-800">Dim Pahar, located between Alikadam and Thanchi in Bandarban, is one of Bangladesh’s highest motorable roads. Known for its scenic beauty and cool climate, it attracts adventurers and nature lovers alike.</p>
+                </div>
+                <figure>
+                    <img
+                    src="Photo/Dim pahar.jpg" />
+                </figure>
+                </div>
+                <!-- Iteam -6 -->
+                <div class="card bg-base-100 w-96 h-96 shadow-sm">
+                <div class="card-body">
+                    <h2 class="text-2xl font-bold text-center">Nilgiri</h2>
+                    <p class="text-green-800">Nilgiri is a popular hill resort in Bandarban, Bangladesh, located about 2,200 feet above sea level. Known for its cool climate, cloud-covered peaks, and stunning views, it's a favorite tourist destination.</p>
+                </div>
+                <figure>
+                    <img
+                    src="Photo/nilgiri2.jpg" />
+                </figure>
+                </div>
+            </div>
+         </section>
+         
+         <!-- Youtube video section -->
+         <section class="my-20">
+         <div class="item-center mb-10">
+                <h1 class="text-3xl font-bold text-center">My Travel Vlog</h1> 
+         </div>
+         <div class="grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1 gap-6 place-items-center">
+            <div class="">
+                <iframe width="360" height="200" src="https://www.youtube.com/embed/0_FGFfYks_o?si=gMcfWS_FpWRPEyfg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="">
+                <iframe width="360" height="200" src="https://www.youtube.com/embed/gWAt41QbsYI?si=aQ09IFejoMEbWGmw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="">
+                <iframe width="360" height="200"  src="https://www.youtube.com/embed/t81SEiRmY3A?si=CqwAsJJ3_wb4o6iA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+         </div>
+        
+        </section>
+
+    </main>
+    <!-- Footer Section -->
+    <footer class="footer footer-horizontal bg-black text-white  footer-center bg-base-200 text-base-content p-5">
+  <nav class="grid grid-flow-col gap-8">
+    <h3 class="text-white text-center">Travel and Perception Our Motherland</h3>
+  </nav>
+  <nav>
+    <div class="grid grid-flow-col gap-6">
+      <a onclick="document.location='https://www.youtube.com/@ShiponTheTraveller'">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          class="fill-current">
+          <path
+            d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"></path>
+        </svg>
+      </a>
+      <a onclick="document.location='https://www.facebook.com/shipon.27/'">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          class="fill-current">
+          <path
+            d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path>
+        </svg>
+      </a>
+    </div>
+  </nav>
+  <aside>
+    <p>Copyright 2025 © Shipon Ahmed - All right reserved.</p>
+  </aside>
+</footer>
+</body>
+</html>
